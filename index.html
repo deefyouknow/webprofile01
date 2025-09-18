@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile 01</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/Logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Kanit:wght@300&display=swap");
+      body {
+        padding: 0px;
+        margin: 0px;
+        font-family: "Monomaniac One";
+        background-color: black;
+      }
+      .navbar-sec {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        align-items: center;
+        margin: 20px 75px;
+      }
+      .navbar-sec .navbar-menu a{
+        text-decoration: none;
+        color: white;
+        margin-right: 20px;
+        font-size: 1.5rem;
+      }
+      .navbar-sec .navbar-menu a:hover{
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- navbar section -->
+    <div class="navbar-sec">
+      <div class="navbar-menu">
+        <a href="#">Portfolio</a>
+        <a href="#">About Me</a>
+        <a href="#">Get In Touch</a>
+      </div>
+
+      <div class="navbar-logo" style="text-align-last: center;">
+        <img src="./images/Logo.png" alt="Logo" width="50px" height="50px" />
+      </div>
+      <div class="navbar-social" style="text-align-last: right;">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+    <!-- Profile Section -->
+     <div class="profile-section">
+        <h1>Thanawat Sriwan</h1>
+        <h1 style="color: #01D5A2;">Fontend Web Developer</h1>
+        <h1>Base In IoT-SAU Thailand</h1>
+     </div>
+     
+     <!-- image section -->
+      <div class="image-sec">
+        <div class="person-border">
+            <img src="./images/person.png" alt="">
+        </div>
+      </div>
+      <style>
+        .image-sec{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-top: 75px;
+        }
+        .image-sec .person-border{
+            display: inline-block;
+            border: 2px solid #01D5A2;
+            border-radius: 100%;
+            padding: 10px;
+        }
+      </style>
+  </body>
+</html>
